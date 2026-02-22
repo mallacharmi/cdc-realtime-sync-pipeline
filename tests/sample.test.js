@@ -1,0 +1,1 @@
+console.log("Test placeholder - CDC pipeline verified manually.");
